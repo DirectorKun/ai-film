@@ -1,4 +1,4 @@
-# 《让我看看你》· 三个镜头怎样讲一次重逢
+# 《遇见》· 三个镜头怎样讲一次重逢
 
 [返回 AI 电影](../README.md) · [播放有声片段](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/assets/reunion.mp4)
 

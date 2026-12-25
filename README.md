@@ -11,11 +11,11 @@
 | 人物为什么在这一刻犹豫？对方看见了什么？镜头该多等多久？ | **AI 电影**。先写剧本、确认风格，再做分镜。用自然语言讲戏，把摄影安排放进动作里，交付前检查跨镜连续性。 |
 | 怎样把广告、品牌片或短片交给团队制作？哪些素材要先出，哪些镜头能一起生成？ | **[AI 视频制作 SOP](https://github.com/DirectorKun/ai-video-skills)**。按九段式组织视频提示词，配套资产清单、生成分组、剪辑步骤和上线检查。 |
 
-## 演示 ·《让我看看你》
+## 演示 ·《遇见》
 
 一名美军士兵刚从前线撤下来，在医疗帐篷前认出了自己的恋人。他一直以为她还在美国。她知道他怕自己遇险，瞒着他参加了医疗队。
 
-[![《让我看看你》片段。士兵看向护士，她接应担架，镜头回到他的脸上。](assets/reunion.gif)](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/assets/reunion.mp4)
+[![《遇见》片段。士兵看向护士，她接应担架，镜头回到他的脸上。](assets/reunion.gif)](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/assets/reunion.mp4)
 
 **[看有声版 · 8.63 秒](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/assets/reunion.mp4)**　｜　[查看视频文件](assets/reunion.mp4)　｜　[试用这场戏的提示词](examples/reunion.md)
 

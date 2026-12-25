@@ -2,28 +2,6 @@
 
 从一句故事出发，把人物为什么改变主意、镜头该留给谁、什么时候才该切，写进剧本、分镜和视频提示词。
 
-## 快速安装
-
-**推荐模型**　[GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · [Gemini 4 Neon](https://antigravity.google/docs/models/#gemini-neon)（Antigravity 中显示为 Gemini Neon）
-
-写人物潜台词、设计多镜头调度或检查长剧本的连续性时，建议优先选用以上模型。安装技能后，在平台的模型菜单中选择账号可用的型号。
-
-### ChatGPT · 一键发起安装
-
-**[打开 ChatGPT，带入安装请求 ↗](https://chatgpt.com/?q=%E8%AF%B7%E5%B8%AE%E6%88%91%E5%9C%A8%20ChatGPT%20%E4%B8%AD%E5%AE%89%E8%A3%85%20AI%20%E7%94%B5%E5%BD%B1%E6%8A%80%E8%83%BD%20ai-film%E3%80%82%E8%AF%B7%E4%BB%8E%20https%3A%2F%2Fgithub.com%2FDirectorKun%2Fai-film%2Fraw%2Frefs%2Fheads%2Fmain%2Fdownloads%2Fai-film.zip%20%E8%AF%BB%E5%8F%96%E5%AE%89%E8%A3%85%E5%8C%85%EF%BC%8C%E4%BF%9D%E7%95%99%20SKILL.md%E3%80%81references%20%E5%92%8C%20agents%20%E7%9A%84%E5%86%85%E5%AE%B9%E3%80%82%E5%85%88%E8%AE%A9%E6%88%91%E7%A1%AE%E8%AE%A4%E5%AE%89%E8%A3%85%E3%80%82%E8%8B%A5%E6%97%A0%E6%B3%95%E8%AF%BB%E5%8F%96%E9%93%BE%E6%8E%A5%EF%BC%8C%E8%AF%B7%E6%8F%90%E7%A4%BA%E6%88%91%E4%B8%8A%E4%BC%A0%20ZIP%E3%80%82)**　·　[下载技能包](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip)
-
-发送预填的请求，按 ChatGPT 提示确认安装。如果请求没有自动带入或无法读取链接，下载 ZIP 后，在 [ChatGPT 的技能页](https://chatgpt.com/skills) 选择「添加 → 从电脑上传」，直接选择 ZIP。此功能需账号和工作区开放 [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)。
-
-### Antigravity · 一条命令安装
-
-准备好 Node.js 22.20 或更高版本，点击代码块右侧的复制按钮，在终端粘贴运行。命令会将 `ai-film` 安装到 [Antigravity 全局技能目录](https://antigravity.google/docs/skills/)。如有同名技能的本地修改，请先备份。
-
-```bash
-npx --yes skills@1.12.2 add DirectorKun/ai-film -a antigravity -g -y --copy
-```
-
-新开对话，输入 `/ai-film` 调用。也可以[下载 ZIP](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip)，把解压出的 `ai-film` 文件夹放进 `~/.gemini/config/skills/`。
-
 [观看有声样片](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/assets/reunion.mp4) · [试用示例](#开始使用) · [查看技能入口](SKILL.md)
 
 ## AI 电影和 AI 视频 SOP 怎么选？
@@ -52,6 +30,28 @@ npx --yes skills@1.12.2 add DirectorKun/ai-film -a antigravity -g -y --copy
 | [![士兵头肩正面和正、侧、背全身试装照](assets/preview/soldier.jpg)](assets/soldier.jpg) | [![护士头肩正面和正、侧、背全身试装照](assets/preview/nurse.jpg)](assets/nurse.jpg) |
 | **03　帐外看入口** | **04　帐内看行军道** |
 | [![医疗帐篷门帘、木柱和木板通道](assets/preview/tent.jpg)](assets/tent.jpg) | [![从帐内望向泥路、树篱和军用卡车](assets/preview/road.jpg)](assets/road.jpg) |
+
+## 快速安装
+
+**推荐模型**　[GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · [Gemini 4 Neon](https://antigravity.google/docs/models/#gemini-neon)（Antigravity 中显示为 Gemini Neon）
+
+写人物潜台词、设计多镜头调度或检查长剧本的连续性时，建议优先选用以上模型。安装技能后，在平台的模型菜单中选择账号可用的型号。
+
+### ChatGPT · 一键发起安装
+
+**[打开 ChatGPT，带入安装请求 ↗](https://chatgpt.com/?q=%E8%AF%B7%E5%B8%AE%E6%88%91%E5%9C%A8%20ChatGPT%20%E4%B8%AD%E5%AE%89%E8%A3%85%20AI%20%E7%94%B5%E5%BD%B1%E6%8A%80%E8%83%BD%20ai-film%E3%80%82%E8%AF%B7%E4%BB%8E%20https%3A%2F%2Fgithub.com%2FDirectorKun%2Fai-film%2Fraw%2Frefs%2Fheads%2Fmain%2Fdownloads%2Fai-film.zip%20%E8%AF%BB%E5%8F%96%E5%AE%89%E8%A3%85%E5%8C%85%EF%BC%8C%E4%BF%9D%E7%95%99%20SKILL.md%E3%80%81references%20%E5%92%8C%20agents%20%E7%9A%84%E5%86%85%E5%AE%B9%E3%80%82%E5%85%88%E8%AE%A9%E6%88%91%E7%A1%AE%E8%AE%A4%E5%AE%89%E8%A3%85%E3%80%82%E8%8B%A5%E6%97%A0%E6%B3%95%E8%AF%BB%E5%8F%96%E9%93%BE%E6%8E%A5%EF%BC%8C%E8%AF%B7%E6%8F%90%E7%A4%BA%E6%88%91%E4%B8%8A%E4%BC%A0%20ZIP%E3%80%82)**　·　[下载技能包](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip)
+
+发送预填的请求，按 ChatGPT 提示确认安装。如果请求没有自动带入或无法读取链接，下载 ZIP 后，在 [ChatGPT 的技能页](https://chatgpt.com/skills) 选择「添加 → 从电脑上传」，直接选择 ZIP。此功能需账号和工作区开放 [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)。
+
+### Antigravity · 一条命令安装
+
+准备好 Node.js 22.20 或更高版本，点击代码块右侧的复制按钮，在终端粘贴运行。命令会将 `ai-film` 安装到 [Antigravity 全局技能目录](https://antigravity.google/docs/skills/)。如有同名技能的本地修改，请先备份。
+
+```bash
+npx --yes skills@1.12.2 add DirectorKun/ai-film -a antigravity -g -y --copy
+```
+
+新开对话，输入 `/ai-film` 调用。也可以[下载 ZIP](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip)，把解压出的 `ai-film` 文件夹放进 `~/.gemini/config/skills/`。
 
 ## 开始使用
 

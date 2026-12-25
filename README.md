@@ -2,7 +2,29 @@
 
 从一句故事出发，把人物为什么改变主意、镜头该留给谁、什么时候才该切，写进剧本、分镜和视频提示词。
 
-[下载 AI 电影技能包](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip) · [观看有声样片](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/assets/reunion.mp4) · [查看技能入口](SKILL.md)
+## 快速安装
+
+**推荐模型**　[GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · [Gemini 4 Neon](https://antigravity.google/docs/models/#gemini-neon)（Antigravity 中显示为 Gemini Neon）
+
+写人物潜台词、设计多镜头调度或检查长剧本的连续性时，建议优先选用以上模型。安装技能后，在平台的模型菜单中选择账号可用的型号。
+
+### ChatGPT · 一键发起安装
+
+**[打开 ChatGPT，带入安装请求 ↗](https://chatgpt.com/?q=%E8%AF%B7%E5%B8%AE%E6%88%91%E5%9C%A8%20ChatGPT%20%E4%B8%AD%E5%AE%89%E8%A3%85%20AI%20%E7%94%B5%E5%BD%B1%E6%8A%80%E8%83%BD%20ai-film%E3%80%82%E8%AF%B7%E4%BB%8E%20https%3A%2F%2Fgithub.com%2FDirectorKun%2Fai-film%2Fraw%2Frefs%2Fheads%2Fmain%2Fdownloads%2Fai-film.zip%20%E8%AF%BB%E5%8F%96%E5%AE%89%E8%A3%85%E5%8C%85%EF%BC%8C%E4%BF%9D%E7%95%99%20SKILL.md%E3%80%81references%20%E5%92%8C%20agents%20%E7%9A%84%E5%86%85%E5%AE%B9%E3%80%82%E5%85%88%E8%AE%A9%E6%88%91%E7%A1%AE%E8%AE%A4%E5%AE%89%E8%A3%85%E3%80%82%E8%8B%A5%E6%97%A0%E6%B3%95%E8%AF%BB%E5%8F%96%E9%93%BE%E6%8E%A5%EF%BC%8C%E8%AF%B7%E6%8F%90%E7%A4%BA%E6%88%91%E4%B8%8A%E4%BC%A0%20ZIP%E3%80%82)**　·　[下载技能包](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip)
+
+发送预填的请求，按 ChatGPT 提示确认安装。如果请求没有自动带入或无法读取链接，下载 ZIP 后，在 [ChatGPT 的技能页](https://chatgpt.com/skills) 选择「添加 → 从电脑上传」，直接选择 ZIP。此功能需账号和工作区开放 [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)。
+
+### Antigravity · 一条命令安装
+
+准备好 Node.js 22.20 或更高版本，点击代码块右侧的复制按钮，在终端粘贴运行。命令会将 `ai-film` 安装到 [Antigravity 全局技能目录](https://antigravity.google/docs/skills/)。如有同名技能的本地修改，请先备份。
+
+```bash
+npx --yes skills@1.12.2 add DirectorKun/ai-film -a antigravity -g -y --copy
+```
+
+新开对话，输入 `/ai-film` 调用。也可以[下载 ZIP](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip)，把解压出的 `ai-film` 文件夹放进 `~/.gemini/config/skills/`。
+
+[观看有声样片](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/assets/reunion.mp4) · [试用示例](#开始使用) · [查看技能入口](SKILL.md)
 
 ## AI 电影和 AI 视频 SOP 怎么选？
 
@@ -33,11 +55,13 @@
 
 ## 开始使用
 
-下载 [ai-film.zip](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip) 并解压。使用 Codex 时，将解压后的 `ai-film` 文件夹放入 `~/.codex/skills/`，确认入口是 `~/.codex/skills/ai-film/SKILL.md`。开启新会话后，用 `$ai-film` 调用。
+在 ChatGPT 中选用 AI 电影，或在 Antigravity 中输入 `/ai-film`，然后试试这段话。
 
 ```text
-$ai-film 写一场 15 秒的重逢戏。一个刚从前线撤下的士兵，在医疗帐篷前认出了瞒着他参加医疗队的恋人。不要对白，开场直接进入辨认的瞬间。先给我剧本和风格建议。
+写一场 15 秒的重逢戏。一个刚从前线撤下的士兵，在医疗帐篷前认出了瞒着他参加医疗队的恋人。不要对白，开场直接进入辨认的瞬间。先给我剧本和风格建议。
 ```
+
+**Codex 用户**也可以下载 [ai-film.zip](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip) 并解压。将 `ai-film` 文件夹放入 `~/.codex/skills/`，确认入口是 `~/.codex/skills/ai-film/SKILL.md`。开启新会话后，用 `$ai-film` 调用。
 
 默认从写实出发。未指定风格时，技能会给出两三个方向，等你选定后再做分镜。已有剧本、人物或定稿分镜，也可以直接从需要修改的部分开始。写剧本和提示词无需生成工具，实际出图或拍片需要可用的生成服务及单独授权。
 

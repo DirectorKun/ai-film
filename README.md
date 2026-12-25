@@ -37,6 +37,14 @@
 
 写人物潜台词、设计多镜头调度或检查长剧本的连续性时，建议优先选用以上模型。安装技能后，在平台的模型菜单中选择账号可用的型号。
 
+### 一句话安装
+
+复制下面这句话，发给 ChatGPT 或 Antigravity。
+
+```text
+帮我部署 https://github.com/DirectorKun/ai-film
+```
+
 ### ChatGPT · 一键发起安装
 
 **[打开 ChatGPT，带入安装请求 ↗](https://chatgpt.com/?q=%E8%AF%B7%E5%B8%AE%E6%88%91%E5%9C%A8%20ChatGPT%20%E4%B8%AD%E5%AE%89%E8%A3%85%20AI%20%E7%94%B5%E5%BD%B1%E6%8A%80%E8%83%BD%20ai-film%E3%80%82%E8%AF%B7%E4%BB%8E%20https%3A%2F%2Fgithub.com%2FDirectorKun%2Fai-film%2Fraw%2Frefs%2Fheads%2Fmain%2Fdownloads%2Fai-film.zip%20%E8%AF%BB%E5%8F%96%E5%AE%89%E8%A3%85%E5%8C%85%EF%BC%8C%E4%BF%9D%E7%95%99%20SKILL.md%E3%80%81references%20%E5%92%8C%20agents%20%E7%9A%84%E5%86%85%E5%AE%B9%E3%80%82%E5%85%88%E8%AE%A9%E6%88%91%E7%A1%AE%E8%AE%A4%E5%AE%89%E8%A3%85%E3%80%82%E8%8B%A5%E6%97%A0%E6%B3%95%E8%AF%BB%E5%8F%96%E9%93%BE%E6%8E%A5%EF%BC%8C%E8%AF%B7%E6%8F%90%E7%A4%BA%E6%88%91%E4%B8%8A%E4%BC%A0%20ZIP%E3%80%82)**　·　[下载技能包](https://github.com/DirectorKun/ai-film/raw/refs/heads/main/downloads/ai-film.zip)
